@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-06T12:02:05Z",
+  "generated": "2026-12-09T12:02:57Z",
   "note": "Compiled via web search, not a live feed. Refresh by asking Claude to look up news again for the current screener picks. The newsUrl for each company is a live, continuously-updating source you can open for anything more recent than the note below.",
   "companies": {
     "ABG": {
@@ -20,11 +20,11 @@
     },
     "IMI": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-IMI/news/",
-      "note": "H1 2026 net income rose about 50% to US$14.0M from US$9.4M as revenue grew 4% to US$465M, helped by automotive camera/lighting, medical and power-module programs and a gross margin of 10.5% vs 8.7% (reported Aug 2026)."
+      "note": "Nine-month 2026 revenue rose 3.6% to US$703.2M and core EBITDA 12% to US$56.5M, with gross margin improving to 10.4% from 9.0%, helped by new data-center power-module packaging wins and automotive camera demand (reported Nov 2026)."
     },
     "ION": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-ION/news/",
-      "note": "H1 2026 net income rose to about US$2.9M from US$1.6M as revenue grew about 30% to US$68.7M, with Q2 revenue up 44% to US$37.6M (results filed Aug 2026); paid a ₱0.10/share dividend on Jun 25, 2026."
+      "note": "Nine-month 2026 net income rose 77% to US$5.14M from US$2.90M as revenue grew 27% to US$109.4M, with Q3 net income of US$2.13M vs US$1.29M on revenue of US$40.7M (17-Q filed Nov 2026)."
     },
     "NRCP": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-NRCP/news/",
@@ -72,7 +72,7 @@
     },
     "PHR": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-PHR/news/",
-      "note": "Closed Donatela Resort in Bohol on Sep 30, 2026 and turned it over to Land Bank after foreclosure; plans to transfer PH Travel and Leisure to parent Udenna, aiming to reverse a ₱5.95B equity deficit (as of Jun 30) within two years."
+      "note": "Board set a Jan 21, 2027 special stockholders' meeting (disclosed Nov 24, 2026) to rename the company Philippine Mining Resources Holdings Inc. and cut its common-share par value, reportedly to ₱0.10 from ₱1, to address a ₱9.15B deficit."
     },
     "APX": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-APX/news/",
@@ -84,11 +84,11 @@
     },
     "FCG": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-FCG/news/",
-      "note": "Board approved a voluntary delisting on Oct 7, 2026 via a ₱0.82/share tender offer by affiliate Figaro Coffee Systems (financed by a Chinabank loan); shareholder vote set for Nov 13, 2026."
+      "note": "Shareholders approved a voluntary delisting on Nov 13, 2026; Figaro Coffee Systems' ₱0.82/share tender offer for up to 1.29B shares (~₱1.06B) runs Nov 20–Dec 28, with delisting targeted by Jan 20, 2027, pending PSE approval."
     },
     "FGEN": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-FGEN/news/",
-      "note": "Confirmed in mid-July 2026 an unsolicited, non-binding ~US$5B bid from Indonesia's Barito Renewables for its geothermal unit EDC, later saying it has no plans to sell; an Oct 2, 2026 filing disclosed a director's resignation."
+      "note": "Nine-month 2026 attributable recurring net income rose to ₱12.5B from ₱12.1B as revenue jumped 88% to ₱68.2B, led by a 179% rise in EDC's non-hydro recurring income to ₱6.6B (reported Nov 12, 2026)."
     },
     "FOOD": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-FOOD/news/",
@@ -104,7 +104,7 @@
     },
     "PLUS": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-PLUS/news/",
-      "note": "H1 2026 revenue fell 31% to ₱32.85B; S&P assigned a B+ (stable) rating (disclosed Sep 28, 2026); CLSA cut its view on Oct 5, 2026 citing weaker depositing users."
+      "note": "Nine-month 2026 attributable net income fell to ₱8.85B from ₱10.11B as revenue dropped 32% to ₱45.75B; Q3 swung to a ₱947.6M net loss on a ₱4.52B fair-value loss on financial assets (reported Nov 3, 2026)."
     },
     "SGP": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-SGP/news/",
@@ -140,7 +140,7 @@
     },
     "GTCAP": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-GTCAP/news/",
-      "note": "H1 2026 consolidated net income fell 11% to ₱16.41B from ₱18.42B as Toyota Motor Philippines' profit dropped 33% to ₱8.4B on weaker car demand, while Metrobank's ₱24.9B net income was flat (reported Aug 13, 2026)."
+      "note": "Nine-month 2026 net income fell about 10% to ₱23.3B as Toyota Motor Philippines' profit dropped 34% to about ₱11.05B on weaker car demand and Metrobank's earnings slipped 2.6% to about ₱36.3B (reported Nov 12, 2026)."
     },
     "LODE": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-LODE/news/",
@@ -188,7 +188,7 @@
     },
     "SM": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-SM/news/",
-      "note": "H1 2026 consolidated net income rose 8% to ₱45.9B as revenues grew 6% to ₱339.2B on sustained consumer spending, with banking contributing 47% of net income (reported Aug 18, 2026)."
+      "note": "Nine-month 2026 consolidated net income rose 9% to ₱70.2B from ₱64.4B as revenue grew about 5% to ₱506.8B, with banking contributing 48% of earnings (reported Nov 11, 2026)."
     },
     "SSI": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-SSI/news/",
@@ -281,6 +281,30 @@
     "MONDE": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-MONDE/news/",
       "note": "Nine-month 2026 attributable net income rose 21.9% to ₱8.12B and core income 16% to ₱8.34B as revenue grew 7% to ₱67.89B; declared a ₱0.26/share cash dividend, up from ₱0.24 (reported Nov 4, 2026)."
+    },
+    "BC": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-BC/news/",
+      "note": "Nine-month 2026 net income nearly doubled to ₱1.08B from ₱555.5M as revenue rose 47% to ₱3.70B, with Q3 swinging to a ₱132.8M profit from a ₱68.3M loss (17-Q filed Nov 2026); held its annual meeting Nov 11, 2026."
+    },
+    "GCASH": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-GCASH/news/",
+      "note": "Listed Oct 20, 2026 after a record ₱60.9B IPO at ₱6.60/share; on Nov 10 reported nine-month 2026 net income up 17.4% to ₱16.45B, with Q3 net income up 43.3% to ₱5.63B and 42.1M monthly active users."
+    },
+    "GMA7": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-GMA7/news/",
+      "note": "Swung to a Q3 2026 net loss of ₱77.4M from a ₱102M profit as revenue fell 21% to ₱3.06B amid an advertising slump, cutting nine-month profit 98% to ₱33M from ₱2.07B (reported Nov 2026)."
+    },
+    "ICT": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-ICT/news/",
+      "note": "Nine-month 2026 attributable net income rose 20% to US$898.9M and recurring income 22% to US$913.6M as port revenue grew 24% to US$2.90B on 13% higher volume of 12.11M TEUs (reported Nov 11, 2026)."
+    },
+    "MWIDE": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-MWIDE/news/",
+      "note": "Nine-month 2026 consolidated net income surged 75% to ₱876M, already 31% above its FY2025 profit (disclosed Nov 18, 2026); later said it projects full-year 2026 net income of about ₱1.2B."
+    },
+    "TOP": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-TOP/news/",
+      "note": "Nine-month 2026 net income rose 77% to ₱194.2M from ₱109.6M as revenue more than doubled to ₱6.42B on 46% higher fuel volumes; board approved a special dividend of about ₱58M (reported Nov 2026)."
     }
   }
 }
