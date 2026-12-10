@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T12:02:57Z",
+  "generated": "2026-12-10T12:02:40Z",
   "note": "Compiled via web search, not a live feed. Refresh by asking Claude to look up news again for the current screener picks. The newsUrl for each company is a live, continuously-updating source you can open for anything more recent than the note below.",
   "companies": {
     "ABG": {
@@ -305,6 +305,18 @@
     "TOP": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-TOP/news/",
       "note": "Nine-month 2026 net income rose 77% to ₱194.2M from ₱109.6M as revenue more than doubled to ₱6.42B on 46% higher fuel volumes; board approved a special dividend of about ₱58M (reported Nov 2026)."
+    },
+    "ALI": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-ALI/news/",
+      "note": "Nine-month 2026 net income fell 18% to ₱17.5B from ₱21.4B as revenue slid 10.3% to ₱109.2B, though leasing and hospitality revenue rose 8% to ₱37.8B (reported Nov 5, 2026); it awaits approval for a ₱20B mall and hotel infusion into AREIT."
+    },
+    "DHI": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-DHI/news/",
+      "note": "Shares resumed trading Dec 1, 2026 after a 3-month backdoor-listing suspension and fell the 30% limit to ₱10.92; its merger with Indophil and Sonar to control the Tampakan copper-gold project won PCC clearance Nov 9, with SEC approval targeted Feb–Mar 2027."
+    },
+    "LC": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-LC/news/",
+      "note": "H1 2026 consolidated net income more than doubled to ₱1.59B from ₱771M on higher gold and silver prices (reported Aug 11, 2026), after it signed a 25-year agreement with indigenous communities in late July for its Mankayan, Benguet gold-copper project."
     }
   }
 }
