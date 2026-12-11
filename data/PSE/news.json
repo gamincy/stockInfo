@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T12:02:40Z",
+  "generated": "2026-12-11T12:01:53Z",
   "note": "Compiled via web search, not a live feed. Refresh by asking Claude to look up news again for the current screener picks. The newsUrl for each company is a live, continuously-updating source you can open for anything more recent than the note below.",
   "companies": {
     "ABG": {
@@ -184,7 +184,7 @@
     },
     "PXP": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-PXP/news/",
-      "note": "H1 2026 net loss widened to ₱31.6M from ₱22.8M as petroleum revenue fell about 36% on lower crude prices and volumes (reported Aug 4, 2026); chairman Pangilinan said it is courting foreign partners to fund its service contracts."
+      "note": "Nine-month 2026 net loss widened slightly to ₱40.7M from ₱39.8M on higher forex losses and interest costs, though core net loss narrowed to ₱30.9M and petroleum revenue rose 26.9% to ₱63.9M on a larger Galoc stake (reported Oct 30, 2026)."
     },
     "SM": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-SM/news/",
@@ -252,7 +252,7 @@
     },
     "SLF": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-SLF/news/",
-      "note": "Unveiled a global rebrand on Oct 15, 2026, renaming itself Sunlife with a new logo and the tagline \"Making life brighter\"; said Oct 22 it will not redeem its Class A rate-reset preferred shares and will report Q3 2026 results on Nov 4."
+      "note": "Q3 2026 underlying net income rose 9% to C$1.15B (underlying EPS C$2.05, up 10%) while reported net income fell 29% to C$785M; raised its quarterly common dividend to C$1.00 from C$0.96 (reported Nov 4, 2026)."
     },
     "BPI": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-BPI/news/",
@@ -317,6 +317,22 @@
     "LC": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-LC/news/",
       "note": "H1 2026 consolidated net income more than doubled to ₱1.59B from ₱771M on higher gold and silver prices (reported Aug 11, 2026), after it signed a 25-year agreement with indigenous communities in late July for its Mankayan, Benguet gold-copper project."
+    },
+    "ACEN": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-ACEN/news/",
+      "note": "Nine-month 2026 attributable net income rose 84% to ₱3.3B from ₱1.8B on 23% higher attributable output of 5,950 GWh and a ₱1.8B remeasurement gain, though Q3 swung to a ₱609M loss on wind and solar asset charges (reported Nov 11, 2026)."
+    },
+    "FPH": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-FPH/news/",
+      "note": "Board approved on Nov 12, 2026 selling its 90.74% stake in Rockwell Land to Gabby Lopez-led Crème Investment Corp. for about ₱15.9B (₱3.00/share), subject to PCC approval and a mandatory tender offer to Rockwell's minority holders."
+    },
+    "SEVN": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-SEVN/news/",
+      "note": "Nine-month 2026 attributable net income rose 3.2% to ₱2.45B from ₱2.38B as gross revenue grew 17.5% to ₱82.18B, while Q3 net income edged up 1.4% to ₱608.7M."
+    },
+    "SHLPH": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-SHLPH/news/",
+      "note": "Swung to a nine-month 2026 net loss of ₱929.2M from a ₱1.31B profit on higher product costs, a weaker peso and Middle East tensions, despite net sales rising to ₱232.9B from ₱171.7B and positive Q3 core earnings (reported Nov 2026)."
     }
   }
 }
