@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T12:01:53Z",
+  "generated": "2026-12-14T12:01:22Z",
   "note": "Compiled via web search, not a live feed. Refresh by asking Claude to look up news again for the current screener picks. The newsUrl for each company is a live, continuously-updating source you can open for anything more recent than the note below.",
   "companies": {
     "ABG": {
@@ -8,7 +8,7 @@
     },
     "ACR": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-ACR/news/",
-      "note": "Sold its remaining stake in Seafront Resources Corp. (about ₱42M) in March 2026 as part of a portfolio liquidity move."
+      "note": "Nine-month 2026 revenue surged 71% to ₱15.26B from ₱8.90B and net income attributable to the parent rose 32% to ₱916.2M, while consolidated net income edged up to ₱1.84B from ₱1.82B (reported Nov 2026)."
     },
     "AT": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-AT/news/",
@@ -228,7 +228,7 @@
     },
     "APO": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-APO/news/",
-      "note": null
+      "note": "Board approved on Dec 11, 2026 a cash dividend of ₱0.028 per common share, payable Jan 22, 2027 to holders of record as of Dec 29, 2026."
     },
     "FEU": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-FEU/news/",
@@ -300,7 +300,7 @@
     },
     "MWIDE": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-MWIDE/news/",
-      "note": "Nine-month 2026 consolidated net income surged 75% to ₱876M, already 31% above its FY2025 profit (disclosed Nov 18, 2026); later said it projects full-year 2026 net income of about ₱1.2B."
+      "note": "Received three Department of Education Notices of Award dated Dec 7, 2026; board approved Nov 26 a ₱0.145/share cash dividend (record Dec 23, payable Jan 14, 2027) after nine-month 2026 net income rose 75% to ₱876M."
     },
     "TOP": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-TOP/news/",
@@ -333,6 +333,14 @@
     "SHLPH": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-SHLPH/news/",
       "note": "Swung to a nine-month 2026 net loss of ₱929.2M from a ₱1.31B profit on higher product costs, a weaker peso and Middle East tensions, despite net sales rising to ₱232.9B from ₱171.7B and positive Q3 core earnings (reported Nov 2026)."
+    },
+    "MWC": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-MWC/news/",
+      "note": "Nine-month 2026 attributable net income fell 5% to about ₱12B as interest expense nearly doubled on higher borrowings and the Wawa venture's loans, despite revenue up 11% to ₱33.4B on higher East Zone tariffs (reported Nov 10, 2026)."
+    },
+    "UBP": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-UBP/news/",
+      "note": "Nine-month 2026 net income rose 53% to ₱9.9B as net revenues grew 8% to about ₱65.5B with a 6.9% net interest margin; the bank plans to fold UnionDigital Bank and UBX into UnionBank (reported Oct 2026)."
     }
   }
 }
