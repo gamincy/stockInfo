@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-11T15:10:27+08:00",
+  "lastUpdated": "2026-12-14T15:10:28+08:00",
   "buyingPower": 16513.28,
-  "totalPortfolioValue": 153589.68,
-  "currentStocksValue": 137076.4,
+  "totalPortfolioValue": 154516.01,
+  "currentStocksValue": 138002.73,
   "currency": "PHP",
   "holdings": [
     {
@@ -10,10 +10,10 @@
       "name": "Ionics, Inc.",
       "shares": 31000.0,
       "avgPrice": 3.41,
-      "currentPrice": 2.32,
-      "marketValue": 71635.92,
-      "gainLoss": -34074.08,
-      "gainLossPercent": -32.23
+      "currentPrice": 2.35,
+      "marketValue": 72562.24,
+      "gainLoss": -33147.76,
+      "gainLossPercent": -31.36
     },
     {
       "symbol": "MER",

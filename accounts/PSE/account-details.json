@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-11T15:10:17+08:00",
+  "lastUpdated": "2026-12-14T15:10:14+08:00",
   "buyingPower": 15761.51,
-  "totalPortfolioValue": 449322.15,
-  "currentStocksValue": 433560.64,
+  "totalPortfolioValue": 446794.18,
+  "currentStocksValue": 431032.67,
   "currency": "PHP",
   "holdings": [
     {
@@ -10,10 +10,10 @@
       "name": "Ionics, Inc.",
       "shares": 30000.0,
       "avgPrice": 3.4201,
-      "currentPrice": 2.32,
-      "marketValue": 69325.08,
-      "gainLoss": -33277.92,
-      "gainLossPercent": -32.43
+      "currentPrice": 2.35,
+      "marketValue": 70221.53,
+      "gainLoss": -32381.48,
+      "gainLossPercent": -31.56
     },
     {
       "symbol": "MER",
@@ -30,20 +30,20 @@
       "name": "RL Commercial REIT, Inc.",
       "shares": 22700.0,
       "avgPrice": 4.9642,
-      "currentPrice": 5.9,
-      "marketValue": 133400.98,
-      "gainLoss": 20713.64,
-      "gainLossPercent": 18.38
+      "currentPrice": 5.81,
+      "marketValue": 131366.05,
+      "gainLoss": 18678.71,
+      "gainLossPercent": 16.58
     },
     {
       "symbol": "TEL",
       "name": "PLDT Inc.",
       "shares": 155.0,
       "avgPrice": 1368.8327,
-      "currentPrice": 930.0,
-      "marketValue": 143580.61,
-      "gainLoss": -68588.46,
-      "gainLossPercent": -32.33
+      "currentPrice": 921.0,
+      "marketValue": 142191.12,
+      "gainLoss": -69977.95,
+      "gainLossPercent": -32.98
     }
   ]
 }
