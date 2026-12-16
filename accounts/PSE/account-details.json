@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-15T15:10:18+08:00",
+  "lastUpdated": "2026-12-16T15:10:16+08:00",
   "buyingPower": 15761.51,
-  "totalPortfolioValue": 455307.42,
-  "currentStocksValue": 439545.91,
+  "totalPortfolioValue": 450873.5,
+  "currentStocksValue": 435111.99,
   "currency": "PHP",
   "holdings": [
     {
@@ -10,40 +10,40 @@
       "name": "Ionics, Inc.",
       "shares": 30000.0,
       "avgPrice": 3.4201,
-      "currentPrice": 2.45,
-      "marketValue": 73209.68,
-      "gainLoss": -29393.33,
-      "gainLossPercent": -28.65
+      "currentPrice": 2.53,
+      "marketValue": 75600.2,
+      "gainLoss": -27002.81,
+      "gainLossPercent": -26.32
     },
     {
       "symbol": "MER",
       "name": "Manila Electric Company",
       "shares": 200.0,
       "avgPrice": 598.7612,
-      "currentPrice": 454.0,
-      "marketValue": 90441.34,
-      "gainLoss": -29310.9,
-      "gainLossPercent": -24.48
+      "currentPrice": 433.0,
+      "marketValue": 86257.93,
+      "gainLoss": -33494.31,
+      "gainLossPercent": -27.97
     },
     {
       "symbol": "RCR",
       "name": "RL Commercial REIT, Inc.",
       "shares": 22700.0,
       "avgPrice": 4.9642,
-      "currentPrice": 5.77,
-      "marketValue": 130461.63,
-      "gainLoss": 17774.29,
-      "gainLossPercent": 15.77
+      "currentPrice": 5.8,
+      "marketValue": 131139.94,
+      "gainLoss": 18452.6,
+      "gainLossPercent": 16.38
     },
     {
       "symbol": "TEL",
       "name": "PLDT Inc.",
       "shares": 155.0,
       "avgPrice": 1368.8327,
-      "currentPrice": 942.0,
-      "marketValue": 145433.26,
-      "gainLoss": -66735.81,
-      "gainLossPercent": -31.45
+      "currentPrice": 920.5,
+      "marketValue": 142113.92,
+      "gainLoss": -70055.14,
+      "gainLossPercent": -33.02
     }
   ]
 }
