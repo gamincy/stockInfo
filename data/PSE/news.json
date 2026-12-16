@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T12:01:31Z",
+  "generated": "2026-12-16T12:02:05Z",
   "note": "Compiled via web search, not a live feed. Refresh by asking Claude to look up news again for the current screener picks. The newsUrl for each company is a live, continuously-updating source you can open for anything more recent than the note below.",
   "companies": {
     "ABG": {
@@ -20,7 +20,7 @@
     },
     "IMI": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-IMI/news/",
-      "note": "Nine-month 2026 revenue rose 3.6% to US$703.2M and core EBITDA 12% to US$56.5M, with gross margin improving to 10.4% from 9.0%, helped by new data-center power-module packaging wins and automotive camera demand (reported Nov 2026)."
+      "note": "Ayala agreed on Dec 16, 2026 to sell its 51.9% stake to India's Motherson at ₱7.74–₱8.37/share (US$269–291M equity value), with Motherson to follow with a mandatory tender offer and delist IMI from the PSE, subject to regulatory approvals."
     },
     "ION": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-ION/news/",
@@ -28,7 +28,7 @@
     },
     "NRCP": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-NRCP/news/",
-      "note": null
+      "note": "AM Best affirmed in Oct 2026 its B++ (Good) financial strength and bbb issuer credit ratings with stable outlooks; Alexander Reyes succeeded Allan Santos as president and CEO on Oct 1, and the board approved new officer appointments on Nov 26 effective Jan 1, 2027."
     },
     "PAL": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-PAL/news/",
@@ -44,7 +44,7 @@
     },
     "TECH": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-TECH/news/",
-      "note": "Swung to a US$2.8M H1 2026 net loss from a US$1.1M profit as revenue fell 4% to US$25M, mainly on a write-off tied to the June-approved sale of Quintel's operating assets to US-based John Mezzalingua Associates (reported Aug 19, 2026)."
+      "note": "Sold its entire stake in Cirtek Electronics Corp. to India's Sancode Semi for about US$20.2M (approved Oct 26, deed signed Nov 3, 2026) to pay down bank debt; nine-month 2026 net loss was US$1.98M vs a US$2.22M profit on revenue of US$38.7M."
     },
     "TUGS": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-TUGS/news/",
@@ -132,7 +132,7 @@
     },
     "AC": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-AC/news/",
-      "note": "Started on Nov 4, 2026 a ₱650/share tender offer for up to 30.07M shares (~₱19.5B), open until Jan 8, 2027, as part of Mitsubishi Corp.'s ~₱44.5B deal to lift its economic stake to 15% (20% voting), which shareholders backed on Oct 27."
+      "note": "Agreed on Dec 16, 2026 to sell its 51.9% IMI stake to India's Motherson for net proceeds of ₱8.50B–₱9.23B; its ₱650/share tender offer for up to 30.07M shares (~₱19.5B), tied to Mitsubishi's stake increase, runs until Jan 8, 2027."
     },
     "CHP": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-CHP/news/",
@@ -349,6 +349,14 @@
     "STI": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-STI/news/",
       "note": "Q1 FY2026-27 (Jul–Sep 2026) net income fell 17% to ₱514.1M from ₱619.1M as gross revenue dropped 7% to ₱1.342B and enrollment slipped 2% to 130,722 (reported Dec 2, 2026)."
+    },
+    "LTL": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-LTL/news/",
+      "note": "PNB's real-estate spinoff, listed by introduction on Sep 25, 2026 at ₱1.20/share, reported a 16% rise in nine-month 2026 net income (Dec 11) and said on Dec 16 that the 4,780-sqm retail space at PNB Makati Center is fully leased."
+    },
+    "MWP6B": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-MWP6B/news/",
+      "note": "Series 6B preferred shares of Megawide Construction Corp. (MWIDE), listed Apr 14, 2025 at ₱100 with a 7.9606% dividend rate; the issuer won three DepEd Notices of Award dated Dec 7, 2026 after nine-month 2026 net income rose 75% to ₱876M."
     }
   }
 }
