@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T12:02:05Z",
+  "generated": "2026-12-17T12:01:26Z",
   "note": "Compiled via web search, not a live feed. Refresh by asking Claude to look up news again for the current screener picks. The newsUrl for each company is a live, continuously-updating source you can open for anything more recent than the note below.",
   "companies": {
     "ABG": {
@@ -328,7 +328,7 @@
     },
     "SEVN": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-SEVN/news/",
-      "note": "Nine-month 2026 attributable net income rose 3.2% to ₱2.45B from ₱2.38B as gross revenue grew 17.5% to ₱82.18B, while Q3 net income edged up 1.4% to ₱608.7M."
+      "note": "Opened its 5,000th 7-Eleven store in Lapu-Lapu City, Cebu (reported Dec 4, 2026), reaching its store target; nine-month 2026 attributable net income rose 3.2% to ₱2.45B as gross revenue grew 17.5% to ₱82.18B."
     },
     "SHLPH": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-SHLPH/news/",
@@ -357,6 +357,14 @@
     "MWP6B": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-MWP6B/news/",
       "note": "Series 6B preferred shares of Megawide Construction Corp. (MWIDE), listed Apr 14, 2025 at ₱100 with a 7.9606% dividend rate; the issuer won three DepEd Notices of Award dated Dec 7, 2026 after nine-month 2026 net income rose 75% to ₱876M."
+    },
+    "AP": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-AP/news/",
+      "note": "Nine-month 2026 net income rose 13% to ₱26.2B and core income 11% to ₱25.5B, though Q3 profit fell about 26% to ₱7.8B on coal plant outages (reported Oct 29, 2026); unit East Asia Utilities switched on a 13-MW Cebu battery system in early Dec."
+    },
+    "PRIM": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-PRIM/news/",
+      "note": "Disclosed on Dec 3, 2026 that SEC penalties for holding its 2024 and 2025 annual stockholders' meetings more than 60 days past the legal deadline became final and enforceable; Q1 2026 net loss was about ₱1.40M vs ₱1.23M a year earlier."
     }
   }
 }
