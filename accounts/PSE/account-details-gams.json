@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T15:10:33+08:00",
+  "lastUpdated": "2026-12-18T15:10:46+08:00",
   "buyingPower": 16513.28,
-  "totalPortfolioValue": 162275.24,
-  "currentStocksValue": 145761.96,
+  "totalPortfolioValue": 160163.61,
+  "currentStocksValue": 143650.33,
   "currency": "PHP",
   "holdings": [
     {
@@ -10,20 +10,20 @@
       "name": "Ionics, Inc.",
       "shares": 31000.0,
       "avgPrice": 3.41,
-      "currentPrice": 2.64,
-      "marketValue": 81516.73,
-      "gainLoss": -24193.27,
-      "gainLossPercent": -22.89
+      "currentPrice": 2.62,
+      "marketValue": 80899.18,
+      "gainLoss": -24810.82,
+      "gainLossPercent": -23.47
     },
     {
       "symbol": "MER",
       "name": "Manila Electric Company",
       "shares": 150.0,
       "avgPrice": 297.2744,
-      "currentPrice": 430.0,
-      "marketValue": 64245.23,
-      "gainLoss": 19654.07,
-      "gainLossPercent": 44.08
+      "currentPrice": 420.0,
+      "marketValue": 62751.15,
+      "gainLoss": 18159.99,
+      "gainLossPercent": 40.73
     }
   ]
 }
