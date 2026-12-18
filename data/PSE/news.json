@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:01:26Z",
+  "generated": "2026-12-18T12:01:34Z",
   "note": "Compiled via web search, not a live feed. Refresh by asking Claude to look up news again for the current screener picks. The newsUrl for each company is a live, continuously-updating source you can open for anything more recent than the note below.",
   "companies": {
     "ABG": {
@@ -308,7 +308,7 @@
     },
     "ALI": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-ALI/news/",
-      "note": "Nine-month 2026 net income fell 18% to ₱17.5B from ₱21.4B as revenue slid 10.3% to ₱109.2B, though leasing and hospitality revenue rose 8% to ₱37.8B (reported Nov 5, 2026); it awaits approval for a ₱20B mall and hotel infusion into AREIT."
+      "note": "Sold 65M AREIT shares at ₱31.55 each (about ₱2.05B) in a block sale settled Dec 9, 2026, earmarking proceeds for projects incl. Mandarin Oriental Manila; nine-month 2026 net income fell 18% to ₱17.5B as revenue slid 10.3%."
     },
     "DHI": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-DHI/news/",
@@ -365,6 +365,14 @@
     "PRIM": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-PRIM/news/",
       "note": "Disclosed on Dec 3, 2026 that SEC penalties for holding its 2024 and 2025 annual stockholders' meetings more than 60 days past the legal deadline became final and enforceable; Q1 2026 net loss was about ₱1.40M vs ₱1.23M a year earlier."
+    },
+    "FNI": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-FNI/news/",
+      "note": "Nine-month 2026 net income rose 50.9% to ₱2.29B as revenue grew 36.9% to ₱9.15B on 9% higher nickel ore shipments of 3.994M WMT and a 16.9% higher average price of US$37.39/WMT (reported Nov 13, 2026)."
+    },
+    "VLL2B": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-VLL2B/news/",
+      "note": "Vista Land declared on Dec 3, 2026 a ₱2.10/share quarterly dividend on these 8.4% Series 2B preferreds for 2027 (first record Dec 18, paid Jan 4, 2027), while the company's shares remain suspended since June 2026 over overdue financial filings."
     }
   }
 }
