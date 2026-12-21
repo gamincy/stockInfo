@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T12:01:34Z",
+  "generated": "2026-12-21T12:01:22Z",
   "note": "Compiled via web search, not a live feed. Refresh by asking Claude to look up news again for the current screener picks. The newsUrl for each company is a live, continuously-updating source you can open for anything more recent than the note below.",
   "companies": {
     "ABG": {
@@ -104,7 +104,7 @@
     },
     "PLUS": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-PLUS/news/",
-      "note": "Nine-month 2026 attributable net income fell to ₱8.85B from ₱10.11B as revenue dropped 32% to ₱45.75B; Q3 swung to a ₱947.6M net loss on a ₱4.52B fair-value loss on financial assets (reported Nov 3, 2026)."
+      "note": "Board approved Dec 16, 2026 converting HK$1.6B of convertible notes at HK$1/share into a 53.89% stake in HK-listed International Entertainment Corp., owner of New Coast Hotel Manila, effective Jan 4, 2027; Q3 2026 net loss was ₱947.6M."
     },
     "SGP": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-SGP/news/",
@@ -200,7 +200,7 @@
     },
     "DITO": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-DITO/news/",
-      "note": "Q1 2026 attributable net loss widened to ₱6.76B from ₱1.66B on DITO Telecommunity's network expansion costs (reported May 2026); Udenna cut its stake to 48.81% to make room for a new investor; annual meeting held Oct 21, 2026."
+      "note": "Disclosed Dec 16, 2026 that unit DITO Telecommunity missed about ₱7.6B (US$107.6M and RMB74.06M) of interest due Dec 15 on its senior loans and breached a 75:25 debt-to-equity covenant; lenders issued nonpayment notices and reserved their rights."
     },
     "NIKL": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-NIKL/news/",
@@ -373,6 +373,18 @@
     "VLL2B": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-VLL2B/news/",
       "note": "Vista Land declared on Dec 3, 2026 a ₱2.10/share quarterly dividend on these 8.4% Series 2B preferreds for 2027 (first record Dec 18, paid Jan 4, 2027), while the company's shares remain suspended since June 2026 over overdue financial filings."
+    },
+    "BHI": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-BHI/news/",
+      "note": "The PSE sanctioned the company in a notice dated Dec 17, 2026 for breaching four disclosure rules on board/shareholder approvals of material transactions, capitalization changes, charter amendments and securities sales; the penalty was not disclosed."
+    },
+    "GSMI": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-GSMI/news/",
+      "note": "Nine-month 2026 net income rose 3% to about ₱6.53B as pricing and cost efficiencies offset a 4% volume decline; board approved on Nov 4, 2026 a ₱2.50/share regular cash dividend (record Nov 19, paid Dec 4)."
+    },
+    "MER": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-MER/news/",
+      "note": "Nine-month 2026 core net income rose 12% to ₱44.8B and reported net income 21% to ₱44.7B (Oct 28, 2026); on Dec 21 it sought ERC approval of a 15-year, 200 MW baseload supply deal with AboitizPower unit GMEC starting Feb 2029."
     }
   }
 }
