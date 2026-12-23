@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T07:07:57.268660Z",
+  "generated": "2026-12-23T12:31:40.683793Z",
   "asOfDate": "2026-12-23",
   "universeSize": 126,
   "methodology": "Ranks the 126 most liquid PSE tickers that traded on the latest session (2026-12-23) (top 50% by 21-trading-day average peso value traded) by closing-price % change over each lookback window. A ticker is skipped for a window if its nearest prior trade is too stale to represent that window meaningfully.",
@@ -24,8 +24,8 @@
           "startPrice": 48.0,
           "endDate": "2026-12-23",
           "endPrice": 52.0,
-          "avgDailyValue": 526363,
-          "reason": "Gained 8.33% from ₱48.00 (2026-12-22) to ₱52.00 (2026-12-23), average daily turnover ₱526,363 — the top daily mover among liquid, active PSE names over this window."
+          "avgDailyValue": 526610,
+          "reason": "Gained 8.33% from ₱48.00 (2026-12-22) to ₱52.00 (2026-12-23), average daily turnover ₱526,610 — the top daily mover among liquid, active PSE names over this window."
         },
         {
           "symbol": "SCC",
@@ -34,8 +34,8 @@
           "startPrice": 8.3,
           "endDate": "2026-12-23",
           "endPrice": 8.78,
-          "avgDailyValue": 38254838,
-          "reason": "Gained 5.78% from ₱8.30 (2026-12-22) to ₱8.78 (2026-12-23), average daily turnover ₱38,254,838 — the top daily mover among liquid, active PSE names over this window."
+          "avgDailyValue": 38254834,
+          "reason": "Gained 5.78% from ₱8.30 (2026-12-22) to ₱8.78 (2026-12-23), average daily turnover ₱38,254,834 — the top daily mover among liquid, active PSE names over this window."
         },
         {
           "symbol": "FNI",
@@ -54,8 +54,8 @@
           "startPrice": 21.0,
           "endDate": "2026-12-23",
           "endPrice": 22.1,
-          "avgDailyValue": 12939510,
-          "reason": "Gained 5.24% from ₱21.00 (2026-12-22) to ₱22.10 (2026-12-23), average daily turnover ₱12,939,510 — the top daily mover among liquid, active PSE names over this window."
+          "avgDailyValue": 12939500,
+          "reason": "Gained 5.24% from ₱21.00 (2026-12-22) to ₱22.10 (2026-12-23), average daily turnover ₱12,939,500 — the top daily mover among liquid, active PSE names over this window."
         }
       ]
     },
@@ -79,8 +79,8 @@
           "startPrice": 0.285,
           "endDate": "2026-12-23",
           "endPrice": 0.325,
-          "avgDailyValue": 5290154,
-          "reason": "Gained 14.04% from ₱0.28 (2026-12-16) to ₱0.33 (2026-12-23), average daily turnover ₱5,290,154 — the top weekly mover among liquid, active PSE names over this window."
+          "avgDailyValue": 5290773,
+          "reason": "Gained 14.04% from ₱0.28 (2026-12-16) to ₱0.33 (2026-12-23), average daily turnover ₱5,290,773 — the top weekly mover among liquid, active PSE names over this window."
         },
         {
           "symbol": "VREIT",
@@ -109,8 +109,8 @@
           "startPrice": 2.63,
           "endDate": "2026-12-23",
           "endPrice": 2.9,
-          "avgDailyValue": 470937,
-          "reason": "Gained 10.27% from ₱2.63 (2026-12-16) to ₱2.90 (2026-12-23), average daily turnover ₱470,937 — the top weekly mover among liquid, active PSE names over this window."
+          "avgDailyValue": 470932,
+          "reason": "Gained 10.27% from ₱2.63 (2026-12-16) to ₱2.90 (2026-12-23), average daily turnover ₱470,932 — the top weekly mover among liquid, active PSE names over this window."
         }
       ]
     },
@@ -144,8 +144,8 @@
           "startPrice": 1.69,
           "endDate": "2026-12-23",
           "endPrice": 2.22,
-          "avgDailyValue": 3494438,
-          "reason": "Gained 31.36% from ₱1.69 (2026-11-23) to ₱2.22 (2026-12-23), average daily turnover ₱3,494,438 — the top monthly mover among liquid, active PSE names over this window."
+          "avgDailyValue": 3494967,
+          "reason": "Gained 31.36% from ₱1.69 (2026-11-23) to ₱2.22 (2026-12-23), average daily turnover ₱3,494,967 — the top monthly mover among liquid, active PSE names over this window."
         },
         {
           "symbol": "ION",
@@ -164,8 +164,8 @@
           "startPrice": 365.6,
           "endDate": "2026-12-23",
           "endPrice": 441.8,
-          "avgDailyValue": 723946321,
-          "reason": "Gained 20.84% from ₱365.60 (2026-11-23) to ₱441.80 (2026-12-23), average daily turnover ₱723,946,321 — the top monthly mover among liquid, active PSE names over this window."
+          "avgDailyValue": 723946276,
+          "reason": "Gained 20.84% from ₱365.60 (2026-11-23) to ₱441.80 (2026-12-23), average daily turnover ₱723,946,276 — the top monthly mover among liquid, active PSE names over this window."
         }
       ]
     },
@@ -179,8 +179,8 @@
           "startPrice": 0.181,
           "endDate": "2026-12-23",
           "endPrice": 0.325,
-          "avgDailyValue": 5290154,
-          "reason": "Gained 79.56% from ₱0.18 (2026-09-23) to ₱0.33 (2026-12-23), average daily turnover ₱5,290,154 — the top quarterly mover among liquid, active PSE names over this window."
+          "avgDailyValue": 5290773,
+          "reason": "Gained 79.56% from ₱0.18 (2026-09-23) to ₱0.33 (2026-12-23), average daily turnover ₱5,290,773 — the top quarterly mover among liquid, active PSE names over this window."
         },
         {
           "symbol": "LOTO",
@@ -199,8 +199,8 @@
           "startPrice": 1.71,
           "endDate": "2026-12-23",
           "endPrice": 2.22,
-          "avgDailyValue": 3494438,
-          "reason": "Gained 29.82% from ₱1.71 (2026-09-23) to ₱2.22 (2026-12-23), average daily turnover ₱3,494,438 — the top quarterly mover among liquid, active PSE names over this window."
+          "avgDailyValue": 3494967,
+          "reason": "Gained 29.82% from ₱1.71 (2026-09-23) to ₱2.22 (2026-12-23), average daily turnover ₱3,494,967 — the top quarterly mover among liquid, active PSE names over this window."
         },
         {
           "symbol": "SM",
@@ -209,8 +209,8 @@
           "startPrice": 504.5,
           "endDate": "2026-12-23",
           "endPrice": 618.0,
-          "avgDailyValue": 337095975,
-          "reason": "Gained 22.50% from ₱504.50 (2026-09-23) to ₱618.00 (2026-12-23), average daily turnover ₱337,095,975 — the top quarterly mover among liquid, active PSE names over this window."
+          "avgDailyValue": 337095961,
+          "reason": "Gained 22.50% from ₱504.50 (2026-09-23) to ₱618.00 (2026-12-23), average daily turnover ₱337,095,961 — the top quarterly mover among liquid, active PSE names over this window."
         },
         {
           "symbol": "FCG",
