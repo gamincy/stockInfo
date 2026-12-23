@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T12:01:37Z",
+  "generated": "2026-12-23T12:02:31Z",
   "note": "Compiled via web search, not a live feed. Refresh by asking Claude to look up news again for the current screener picks. The newsUrl for each company is a live, continuously-updating source you can open for anything more recent than the note below.",
   "companies": {
     "ABG": {
@@ -372,7 +372,7 @@
     },
     "VLL2B": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-VLL2B/news/",
-      "note": "Vista Land declared on Dec 3, 2026 a ₱2.10/share quarterly dividend on these 8.4% Series 2B preferreds for 2027 (first record Dec 18, paid Jan 4, 2027), while the company's shares remain suspended since June 2026 over overdue financial filings."
+      "note": "Issuer Vista Land missed the Dec 7, 2026 maturity of its ₱3.17B bonds, was cut 21 notches to PRS Ca- by PhilRatings on Dec 13 and said it settled them Dec 15 via shareholder advances; it declared ₱2.10/share 2027 dividends on these preferreds Dec 3."
     },
     "BHI": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-BHI/news/",
@@ -389,6 +389,18 @@
     "LTG": {
       "newsUrl": "https://www.tradingview.com/symbols/PSE-LTG/news/",
       "note": "Nine-month 2026 attributable net income hit a record ₱25.82B, up 14% from ₱22.57B, as Fortune Tobacco's profit rose 15% to ₱9.39B on PMFTC price hikes and Tanduay's rose 15% to ₱2.76B (reported Nov 12, 2026)."
+    },
+    "LOTO": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-LOTO/news/",
+      "note": "Nine-month 2026 net income jumped to ₱109.5M from ₱19.7M as gross revenue rose 59% to ₱623.6M, with Q3 net income of ₱92.3M vs a ₱9.3M loss on revenue of ₱360.5M (17-Q for the period ended Sep 30, 2026)."
+    },
+    "SCC": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-SCC/news/",
+      "note": "Skipped the DOE's Semirara coal block auction, whose bids opened Dec 11, 2026 after the Court of Appeals denied its TRO plea that day; it sought reconsideration as its coal contract expires Jul 14, 2027, with contract signing targeted Jan 13, 2027."
+    },
+    "VREIT": {
+      "newsUrl": "https://www.tradingview.com/symbols/PSE-VREIT/news/",
+      "note": "Shares plunged 29.77% to ₱0.92 on Dec 9, 2026, their first trading day since a June suspension over late filings; its delayed 2025 annual report (public Nov 3) showed a ₱12.97B property valuation loss and a ₱11.46B net loss."
     }
   }
 }
