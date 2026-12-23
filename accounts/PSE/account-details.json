@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-22T15:10:34+08:00",
+  "lastUpdated": "2026-12-23T20:21:26+08:00",
   "buyingPower": 15761.51,
-  "totalPortfolioValue": 461782.74,
-  "currentStocksValue": 446021.23,
+  "totalPortfolioValue": 460298.63,
+  "currentStocksValue": 444537.12,
   "currency": "PHP",
   "holdings": [
     {
@@ -10,20 +10,20 @@
       "name": "Ionics, Inc.",
       "shares": 30000.0,
       "avgPrice": 3.4201,
-      "currentPrice": 2.7,
-      "marketValue": 80680.05,
-      "gainLoss": -21922.95,
-      "gainLossPercent": -21.37
+      "currentPrice": 2.6,
+      "marketValue": 77691.9,
+      "gainLoss": -24911.1,
+      "gainLossPercent": -24.28
     },
     {
       "symbol": "MER",
       "name": "Manila Electric Company",
       "shares": 200.0,
       "avgPrice": 598.7612,
-      "currentPrice": 442.0,
-      "marketValue": 88050.82,
-      "gainLoss": -31701.42,
-      "gainLossPercent": -26.47
+      "currentPrice": 441.8,
+      "marketValue": 88010.98,
+      "gainLoss": -31741.26,
+      "gainLossPercent": -26.51
     },
     {
       "symbol": "RCR",
@@ -40,10 +40,10 @@
       "name": "PLDT Inc.",
       "shares": 155.0,
       "avgPrice": 1368.8327,
-      "currentPrice": 932.0,
-      "marketValue": 143889.38,
-      "gainLoss": -68279.69,
-      "gainLossPercent": -32.18
+      "currentPrice": 942.0,
+      "marketValue": 145433.26,
+      "gainLoss": -66735.81,
+      "gainLossPercent": -31.45
     }
   ]
 }
